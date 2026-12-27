@@ -1,0 +1,6 @@
+# Only project sources belong in the public repository.
+/*
+!/.gitignore
+!/README.md
+!/web/
+!/docs/

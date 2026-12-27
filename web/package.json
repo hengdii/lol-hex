@@ -1,0 +1,40 @@
+{
+  "name": "hex-compass",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python3 scripts/data.py",
+    "dev": "node scripts/project.mjs dev",
+    "typecheck": "node scripts/project.mjs typecheck",
+    "test": "node scripts/project.mjs test",
+    "test:stress": "node scripts/project.mjs test --stress",
+    "test:browser": "node scripts/test-browser.mjs",
+    "build": "node scripts/project.mjs build",
+    "demo": "node scripts/project.mjs build --demo",
+    "test:demo": "node scripts/project.mjs test --demo",
+    "preview": "node scripts/serve.mjs",
+    "preview:demo": "node scripts/serve.mjs --demo",
+    "format": "prettier --write \"src/*.{css,vue,ts}\" \"scripts/*.mjs\" index.html package.json tsconfig.json vite.config.ts",
+    "test:layout": "node scripts/check-layout.mjs",
+    "verify:data": "python3 scripts/verify-data.py"
+  },
+  "dependencies": {
+    "lucide-vue-next": "1.0.0",
+    "vue": "3.5.31"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "esbuild": "0.25.12",
+    "playwright": "1.65.2",
+    "prettier": "3.6.2",
+    "qrcode": "^1.5.4",
+    "sharp": "0.35.5",
+    "typescript": "5.9.3",
+    "vite": "6.4.2",
+    "vue-tsc": "2.2.12"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
